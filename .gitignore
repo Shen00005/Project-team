@@ -1,0 +1,25 @@
+# Per-session state and worktrees
+.state/
+.worktrees/
+**/.state/
+.claude/
+
+# Logs / DB / build
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Internal / non-plugin content (kept locally, not part of the published plugin)
+benchmark/
+docs/
+public/
+tests/scenarios/
+**/lighthouse.json
+node_modules/

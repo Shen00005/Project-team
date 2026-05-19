@@ -1,0 +1,19 @@
+{
+  "name": "projectteam",
+  "description": "Multi-agent orchestration for Claude Code: planner, plan-reviewer, coder, integrator, debugger, QA quartet, plus multi-team coordination via programs, dependencies, contracts, and a Director. Cross-terminal state via stdio MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ShenModo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "multi-agent",
+    "workflow",
+    "planning",
+    "qa",
+    "subagents",
+    "enterprise",
+    "multi-team"
+  ]
+}
